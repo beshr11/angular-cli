@@ -30,10 +30,10 @@
   "devDependencies": {
     "@angular-devkit/schematics": "workspace:*",
     "@angular/common": "20.0.0",
-    "@angular/compiler": "20.0.0",
-    "@angular/core": "20.0.0",
+    "@angular/compiler": "20.3.16",
+    "@angular/core": "20.3.18",
     "@angular/platform-browser": "20.0.0",
-    "@angular/platform-server": "20.0.0",
+    "@angular/platform-server": "20.3.21",
     "@angular/router": "20.0.0",
     "@schematics/angular": "workspace:*"
   },
