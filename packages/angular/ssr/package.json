@@ -29,11 +29,11 @@
   },
   "devDependencies": {
     "@angular-devkit/schematics": "workspace:*",
-    "@angular/common": "20.0.0",
+    "@angular/common": "20.3.25",
     "@angular/compiler": "20.0.0",
-    "@angular/core": "20.0.0",
+    "@angular/core": "20.3.25",
     "@angular/platform-browser": "20.0.0",
-    "@angular/platform-server": "20.0.0",
+    "@angular/platform-server": "20.3.24",
     "@angular/router": "20.0.0",
     "@schematics/angular": "workspace:*"
   },
